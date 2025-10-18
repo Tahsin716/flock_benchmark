@@ -1,4 +1,4 @@
-## 📈 Benchmarks
+## 📈 Flock Benchmarks
 
 Comprehensive benchmarks comparing Flock against the most popular Go worker pool libraries and raw goroutines.
 
